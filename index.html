@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --primary: #111827;
+      --accent: #2563eb;
+      --green: #16a34a;
+      --green-bg: #dcfce7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 92px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(17, 24, 39, 0.04);
+    }
+
+    .banner-wrap {
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .banner-img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      background: #0f172a;
+    }
+
+    .banner-content {
+      padding: 20px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: var(--accent);
+    }
+
+    .badge.green {
+      background: var(--green-bg);
+      color: var(--green);
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .creator-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .creator-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #111827;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .creator-name {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .creator-role {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .price-pill {
+      text-align: right;
+    }
+
+    .price-now {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .price-old {
+      font-size: 13px;
+      color: #9ca3af;
+      text-decoration: line-through;
+      margin-left: 4px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      color: #1f2937;
+    }
+
+    .check {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--green-bg);
+      color: var(--green);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .steps {
+      display: grid;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .step-item {
+      background: #f9fafb;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14px;
+    }
+
+    .step-item strong {
+      color: var(--accent);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .faq-q {
+      font-size: 14.5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .faq-a {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .policy-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .policy-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #ffffff;
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+      z-index: 50;
+      box-shadow: 0 -4px 16px rgba(17, 24, 39, 0.08);
+    }
+
+    .sticky-inner {
+      max-width: 680px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sticky-price {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sticky-price span:first-child {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .sticky-price span:last-child {
+      font-size: 12px;
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .buy-btn {
+      background: #111827;
+      color: #ffffff;
+      border: none;
+      border-radius: 12px;
+      padding: 14px 24px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.15s ease;
+    }
+
+    .buy-btn:hover {
+      opacity: 0.92;
+    }
+
+    /* Post-Payment Unlock Banner */
+    .unlock-box {
+      display: none;
+      background: #ecfdf5;
+      border: 1.5px solid #10b981;
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .unlock-box h3 {
+      color: #065f46;
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .unlock-box p {
+      color: #047857;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: #059669;
+      color: #ffffff;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.6);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      max-width: 560px;
+      width: 100%;
+      max-height: 82vh;
+      overflow-y: auto;
+      border-radius: 16px;
+      padding: 22px;
+      position: relative;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .close-btn {
+      background: #f3f4f6;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .modal-body p,
+    .modal-body li {
+      font-size: 13.5px;
+      color: #374151;
+      margin-bottom: 10px;
+    }
+
+    .modal-body ul {
+      padding-left: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Auto-shown when redirected with ?order_status=PAID -->
+    <div id="unlockBox" class="unlock-box">
+      <h3>Payment Confirmed! Instant Access Unlocked</h3>
+      <p>Thank you for purchasing the <strong>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</strong>. Click below to open/download your PDF pack.</p>
+      <a id="deliveryLinkBtn" href="https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk" target="_blank" rel="noopener" class="download-btn">Open / Download PDF Pack</a>
+    </div>
+
+    <!-- Hero Card -->
+    <div class="card banner-wrap">
+      <img
+        src="banner.png"
+        alt="100+ Viral Reel Hooks & AI Prompts Pack"
+        class="banner-img"
+        onerror="this.style.display='none'"
+      />
+      <div class="banner-content">
+        <div class="badge-row">
+          <span class="badge">DIGITAL PDF + AI PROMPTS</span>
+          <span class="badge green">INSTANT ACCESS</span>
+        </div>
+        <h1>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</h1>
+        <p class="subtitle">
+          104+ ready-to-use Hindi/Hinglish reel hooks aur copy-paste AI prompts—jisse aap sirf 10 minute mein script ready kar saken.
+        </p>
+
+        <div class="creator-bar">
+          <div class="creator-info">
+            <div class="avatar">RM</div>
+            <div>
+              <div class="creator-name">Ravi Kumar Meena</div>
+              <div class="creator-role">Digital Creator & Resource Publisher</div>
+            </div>
+          </div>
+          <div class="price-pill">
+            <span class="price-now">₹99</span>
+            <span class="price-old">₹499</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- What You Get -->
+    <div class="card">
+      <h2>What You Get Inside This Pack</h2>
+      <ul class="feature-list">
+        <li>
+          <span class="check">✓</span>
+          <div><strong>104+ Hindi/Hinglish Opening Hooks:</strong> Tech & AI tools, creator growth, mistakes & myths, comparisons, aur quick wins ke ready-to-use hooks.</div>
+        </li>
+        <li>
+          <span class="check">✓</span>
+          <div><strong>Copy-Paste AI Script Prompts:</strong> Ready prompts jo 30–35 second reel scripts, hook variations, mistake-vs-fix scripts, aur 7-day plans nikal kar dete hain.</div>
+        </li>
+        <li>
+          <span class="check">✓</span>
+          <div><strong>10-Minute Script Workflow:</strong> Hook chunein, AI prompt fill karein, script bol kar check karein, aur shoot/post ke liye ready karein.</div>
+        </li>
+        <li>
+          <span class="check">✓</span>
+          <div><strong>Instant Digital Delivery:</strong> Checkout complete hote hi turant PDF / drive access ke zariye file open aur use karein.</div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- How It Works -->
+    <div class="card">
+      <h2>10-Minute Script System (Kaise Use Karein)</h2>
+      <div class="steps">
+        <div class="step-item"><strong>Step 1:</strong> Niche ke hisaab se pack mein se ek viral opening hook chunein.</div>
+        <div class="step-item"><strong>Step 2:</strong> Matching AI prompt copy karein aur apna topic aur target audience fill karein.</div>
+        <div class="step-item"><strong>Step 3:</strong> Generated script ko ek baar bol kar check karein aur shoot/post karein.</div>
+      </div>
+    </div>
+
+    <!-- FAQs -->
+    <div class="card">
+      <h2>Frequently Asked Questions (FAQs)</h2>
+      <div class="faq-item">
+        <div class="faq-q">Payment ke baad mujhe pack kaise milega?</div>
+        <div class="faq-a">Payment complete hote hi aapko turant access / download link mil jayega, jisse aap PDF aur prompts ko open aur use kar sakte hain.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Kya yeh hooks aur prompts Hindi/Hinglish mein hain?</div>
+        <div class="faq-a">Haan, hooks natural Hindi/Hinglish mein hain aur AI prompts ko aap apne topic aur audience ke hisaab se easily fill aur customize kar sakte hain.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Kya isme koi monthly subscription ya hidden charge hai?</div>
+        <div class="faq-a">Nahi, yeh sirf ₹99 ka one-time payment hai—koi recurring ya monthly charge nahi hai.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Kya main ise apne phone ya laptop dono par use kar sakta hoon?</div>
+        <div class="faq-a">Haan, aap mobile aur desktop dono par file open karke hooks aur prompts copy-paste kar sakte hain.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Kya payment ke baad refund milega?</div>
+        <div class="faq-a">Kyunki yeh ek instant-access digital resource hai, payment aur delivery ke baad refund applicable nahi hota.</div>
+      </div>
+    </div>
+
+    <!-- Cashfree Policy & Support Footer -->
+    <div class="card">
+      <h2>Support & Legal Policies</h2>
+      <p style="font-size: 13.5px; color: var(--muted);">
+        Sold & Managed by <strong>Ravi Kumar Meena</strong> (Jaipur, Rajasthan, India)<br />
+        Customer Support Email: <a href="mailto:Cosmofeed9@gmail.com" style="color: var(--accent);">Cosmofeed9@gmail.com</a>
+      </p>
+      <div class="policy-links">
+        <button class="policy-btn" onclick="openPolicy('terms')">Terms & Conditions</button>
+        <button class="policy-btn" onclick="openPolicy('privacy')">Privacy Policy</button>
+        <button class="policy-btn" onclick="openPolicy('refund')">Refund & Cancellation Policy</button>
+        <button class="policy-btn" onclick="openPolicy('contact')">Contact Us</button>
+      </div>
+      <div class="footer-note">
+        Payments are securely processed via Cashfree Payments. All prices are in INR (₹).
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Bottom Buy Bar -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-price">
+        <span>₹99 <small style="font-size: 13px; color: #9ca3af; text-decoration: line-through; font-weight: 500;">₹499</small></span>
+        <span>One-Time Payment • Instant Access</span>
+      </div>
+      <button id="buyNowBtn" class="buy-btn" onclick="proceedToCheckout()">Buy Now • ₹99</button>
+    </div>
+  </div>
+
+  <!-- Policy Modal -->
+  <div id="policyModal" class="modal-backdrop" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle" style="font-size: 17px; font-weight: 800;">Policy</h3>
+        <button class="close-btn" onclick="closePolicy()">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const CASHFREE_PAYMENT_LINK = "https://payments.cashfree.com/forms/Natwar";
+    const DELIVERY_PDF_LINK = "https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk";
+
+    const POLICIES = {
+      terms: {
+        title: "Terms & Conditions",
+        html: `
+          <p>Welcome to the digital storefront operated by <strong>Ravi Kumar Meena</strong>. By accessing this website and purchasing the <strong>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</strong>, you agree to the following terms:</p>
+          <ul>
+            <li><strong>Digital Product License:</strong> This product is a downloadable digital resource (PDF & prompt guide) licensed for individual/personal creator use. Reselling, redistributing, or sharing the raw file publicly is prohibited.</li>
+            <li><strong>Pricing & Payment:</strong> The product price is ₹99 (INR) as a one-time payment processed securely through Cashfree Payments.</li>
+            <li><strong>Delivery:</strong> Upon successful payment confirmation, instant digital access is provided via redirect link or registered email.</li>
+            <li><strong>Governing Law:</strong> These terms are governed by the laws of India, with jurisdiction in Jaipur, Rajasthan.</li>
+          </ul>
+        `
+      },
+      privacy: {
+        title: "Privacy Policy",
+        html: `
+          <p><strong>Ravi Kumar Meena</strong> respects your privacy and is committed to protecting customer data collected during checkout.</p>
+          <ul>
+            <li><strong>Information Collected:</strong> Basic checkout details such as your name, email address, and phone number required by Cashfree Payments to process the order and deliver the digital product.</li>
+            <li><strong>Payment Security:</strong> We do not store your credit/debit card, UPI, or net-banking credentials on our servers. All transactions are encrypted and handled directly by Cashfree Payments.</li>
+            <li><strong>Data Usage:</strong> Your contact information is used solely for order fulfillment, digital delivery, and customer support. We never sell or rent customer data to third parties.</li>
+          </ul>
+        `
+      },
+      refund: {
+        title: "Refund & Cancellation Policy",
+        html: `
+          <p>Please read our Refund & Cancellation Policy carefully before making a purchase:</p>
+          <ul>
+            <li><strong>No Refund on Digital Downloads:</strong> Because the <em>100+ Viral Reel Hooks & AI Prompts Pack</em> is an instant-access digital download, all sales are final once payment is completed and access is granted.</li>
+            <li><strong>No Cancellations After Payment:</strong> Orders cannot be cancelled once the digital resource link has been issued.</li>
+            <li><strong>Duplicate Payment / Access Issue:</strong> If money was debited twice or you did not receive access due to a technical issue, email us at <strong>Cosmofeed9@gmail.com</strong> within 48 hours with your payment reference ID, and we will resolve it or process a valid refund within 5–7 business days.</li>
+          </ul>
+        `
+      },
+      contact: {
+        title: "Contact Us",
+        html: `
+          <p>For any questions regarding your order, digital file access, or support, please reach out using the details below:</p>
+          <ul>
+            <li><strong>Business / Merchant Name:</strong> Ravi Kumar Meena</li>
+            <li><strong>Support Email:</strong> Cosmofeed9@gmail.com</li>
+            <li><strong>Location:</strong> Jaipur, Rajasthan, India</li>
+            <li><strong>Support Hours:</strong> Monday to Saturday, 10:00 AM – 6:00 PM IST</li>
+          </ul>
+        `
+      }
+    };
+
+    function proceedToCheckout() {
+      window.location.href = CASHFREE_PAYMENT_LINK;
+    }
+
+    function openPolicy(type) {
+      const data = POLICIES[type];
+      if (!data) return;
+      document.getElementById("modalTitle").textContent = data.title;
+      document.getElementById("modalBody").innerHTML = data.html;
+      document.getElementById("policyModal").classList.add("open");
+    }
+
+    function closePolicy() {
+      document.getElementById("policyModal").classList.remove("open");
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === "policyModal") closePolicy();
+    }
+
+    // Check if returning from Cashfree with ?order_status=PAID
+    (function checkPaymentReturn() {
+      const params = new URLSearchParams(window.location.search);
+      const status = (params.get("order_status") || "").toUpperCase();
+      if (status === "PAID" || status === "SUCCESS") {
+        const unlockBox = document.getElementById("unlockBox");
+        const deliveryBtn = document.getElementById("deliveryLinkBtn");
+        deliveryBtn.href = DELIVERY_PDF_LINK;
+        unlockBox.style.display = "block";
+      }
+    })();
+  </script>
+</body>
+</html>
