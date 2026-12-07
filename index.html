@@ -9,14 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f6f7fb;
+      --bg: #f4f6fb;
       --card: #ffffff;
-      --text: #111827;
-      --muted: #4b5563;
-      --border: #e5e7eb;
-      --primary: #111827;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #0f172a;
       --accent: #2563eb;
-      --green: #16a34a;
+      --green: #15803d;
       --green-bg: #dcfce7;
     }
 
@@ -31,7 +31,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding-bottom: 92px;
+      padding-bottom: 96px;
     }
 
     .container {
@@ -40,13 +40,25 @@
       padding: 16px;
     }
 
+    .top-offer-bar {
+      background: #0f172a;
+      color: #ffffff;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      letter-spacing: 0.2px;
+    }
+
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 20px;
       margin-bottom: 16px;
-      box-shadow: 0 2px 10px rgba(17, 24, 39, 0.04);
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
     }
 
     .banner-wrap {
@@ -120,7 +132,7 @@
       width: 40px;
       height: 40px;
       border-radius: 50%;
-      background: #111827;
+      background: #0f172a;
       color: #ffffff;
       font-weight: 700;
       font-size: 14px;
@@ -145,14 +157,14 @@
     }
 
     .price-now {
-      font-size: 22px;
+      font-size: 23px;
       font-weight: 800;
       color: var(--text);
     }
 
     .price-old {
       font-size: 13px;
-      color: #9ca3af;
+      color: #94a3b8;
       text-decoration: line-through;
       margin-left: 4px;
     }
@@ -174,7 +186,7 @@
       align-items: flex-start;
       gap: 10px;
       font-size: 14.5px;
-      color: #1f2937;
+      color: #1e293b;
     }
 
     .check {
@@ -199,7 +211,7 @@
     }
 
     .step-item {
-      background: #f9fafb;
+      background: #f8fafc;
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 12px 14px;
@@ -229,6 +241,27 @@
     .faq-a {
       font-size: 13.5px;
       color: var(--muted);
+    }
+
+    .policy-summary-grid {
+      display: grid;
+      gap: 10px;
+      margin: 12px 0 14px;
+    }
+
+    .policy-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: #334155;
+    }
+
+    .policy-box strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 3px;
     }
 
     .policy-links {
@@ -266,7 +299,7 @@
       border-top: 1px solid var(--border);
       padding: 12px 16px;
       z-index: 50;
-      box-shadow: 0 -4px 16px rgba(17, 24, 39, 0.08);
+      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
     }
 
     .sticky-inner {
@@ -296,7 +329,7 @@
     }
 
     .buy-btn {
-      background: #111827;
+      background: #0f172a;
       color: #ffffff;
       border: none;
       border-radius: 12px;
@@ -354,7 +387,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(17, 24, 39, 0.6);
+      background: rgba(15, 23, 42, 0.6);
       z-index: 100;
       align-items: center;
       justify-content: center;
@@ -386,7 +419,7 @@
     }
 
     .close-btn {
-      background: #f3f4f6;
+      background: #f1f5f9;
       border: none;
       width: 32px;
       height: 32px;
@@ -398,7 +431,7 @@
     .modal-body p,
     .modal-body li {
       font-size: 13.5px;
-      color: #374151;
+      color: #334155;
       margin-bottom: 10px;
     }
 
@@ -409,6 +442,10 @@
 </head>
 <body>
   <div class="container">
+    <div class="top-offer-bar">
+      80% OFF LAUNCH PRICE • ₹99 ONLY (MRP ₹499) • INSTANT DIGITAL ACCESS
+    </div>
+
     <!-- Auto-shown when redirected with ?order_status=PAID -->
     <div id="unlockBox" class="unlock-box">
       <h3>Payment Confirmed! Instant Access Unlocked</h3>
@@ -468,7 +505,7 @@
         </li>
         <li>
           <span class="check">✓</span>
-          <div><strong>Instant Digital Delivery:</strong> Checkout complete hote hi turant PDF / drive access ke zariye file open aur use karein.</div>
+          <div><strong>Instant Digital Delivery:</strong> Payment complete hote hi turant PDF / drive access ke zariye file open aur use karein.</div>
         </li>
       </ul>
     </div>
@@ -508,21 +545,35 @@
       </div>
     </div>
 
-    <!-- Cashfree Policy & Support Footer -->
-    <div class="card">
+    <!-- Support & Legal Policies -->
+    <div id="supportSection" class="card">
       <h2>Support & Legal Policies</h2>
       <p style="font-size: 13.5px; color: var(--muted);">
         Sold & Managed by <strong>Ravi Kumar Meena</strong> (Jaipur, Rajasthan, India)<br />
-        Customer Support Email: <a href="mailto:Cosmofeed9@gmail.com" style="color: var(--accent);">Cosmofeed9@gmail.com</a>
+        Customer Support Email: <a href="mailto:Cosmofeed9@gmail.com" style="color: var(--accent);">Cosmofeed9@gmail.com</a><br />
+        Price: <strong>₹99 (INR)</strong> One-Time Payment • Delivery: <strong>Instant Digital Access</strong>
       </p>
+
+      <div class="policy-summary-grid">
+        <div class="policy-box">
+          <strong>Digital Delivery Policy</strong>
+          Physical shipping nahi hoti; payment confirmation ke baad instant digital PDF/drive link milta hai.
+        </div>
+        <div class="policy-box">
+          <strong>Refund & Return Policy</strong>
+          Digital product access ke baad general refund nahi milta; duplicate charge ya delivery issue par 48 hours ke andar support milta hai.
+        </div>
+      </div>
+
       <div class="policy-links">
         <button class="policy-btn" onclick="openPolicy('terms')">Terms & Conditions</button>
         <button class="policy-btn" onclick="openPolicy('privacy')">Privacy Policy</button>
         <button class="policy-btn" onclick="openPolicy('refund')">Refund & Cancellation Policy</button>
+        <button class="policy-btn" onclick="openPolicy('shipping')">Digital Delivery Policy</button>
         <button class="policy-btn" onclick="openPolicy('contact')">Contact Us</button>
       </div>
       <div class="footer-note">
-        Payments are securely processed via Cashfree Payments. All prices are in INR (₹).
+        Digital resource storefront managed by Ravi Kumar Meena. All prices are in INR (₹).
       </div>
     </div>
   </div>
@@ -531,10 +582,10 @@
   <div class="sticky-bar">
     <div class="sticky-inner">
       <div class="sticky-price">
-        <span>₹99 <small style="font-size: 13px; color: #9ca3af; text-decoration: line-through; font-weight: 500;">₹499</small></span>
+        <span>₹99 <small style="font-size: 13px; color: #94a3b8; text-decoration: line-through; font-weight: 500;">₹499</small></span>
         <span>One-Time Payment • Instant Access</span>
       </div>
-      <button id="buyNowBtn" class="buy-btn" onclick="proceedToCheckout()">Buy Now • ₹99</button>
+      <button id="buyNowBtn" type="button" class="buy-btn" onclick="proceedToCheckout()">Buy Now • ₹99</button>
     </div>
   </div>
 
@@ -550,7 +601,8 @@
   </div>
 
   <script>
-    const CASHFREE_PAYMENT_LINK = "https://payments.cashfree.com/forms/Natwar";
+    // Gateway approval ke baad yahan apna live checkout URL daal sakte hain; abhi khaali rakha gaya hai
+    const CHECKOUT_URL = "";
     const DELIVERY_PDF_LINK = "https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk";
 
     const POLICIES = {
@@ -559,9 +611,9 @@
         html: `
           <p>Welcome to the digital storefront operated by <strong>Ravi Kumar Meena</strong>. By accessing this website and purchasing the <strong>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</strong>, you agree to the following terms:</p>
           <ul>
-            <li><strong>Digital Product License:</strong> This product is a downloadable digital resource (PDF & prompt guide) licensed for individual/personal creator use. Reselling, redistributing, or sharing the raw file publicly is prohibited.</li>
-            <li><strong>Pricing & Payment:</strong> The product price is ₹99 (INR) as a one-time payment processed securely through Cashfree Payments.</li>
-            <li><strong>Delivery:</strong> Upon successful payment confirmation, instant digital access is provided via redirect link or registered email.</li>
+            <li><strong>Digital Product License:</strong> This product is a downloadable digital resource (PDF & prompt guide) licensed for individual/personal creator use. Reselling, redistributing, or sharing the raw file or access link publicly is prohibited.</li>
+            <li><strong>Pricing & Payment:</strong> The product price is ₹99 (INR) as a one-time payment (discounted from MRP ₹499).</li>
+            <li><strong>Delivery:</strong> Upon successful payment confirmation, digital access is provided via redirect link or registered email.</li>
             <li><strong>Governing Law:</strong> These terms are governed by the laws of India, with jurisdiction in Jaipur, Rajasthan.</li>
           </ul>
         `
@@ -569,10 +621,10 @@
       privacy: {
         title: "Privacy Policy",
         html: `
-          <p><strong>Ravi Kumar Meena</strong> respects your privacy and is committed to protecting customer data collected during checkout.</p>
+          <p><strong>Ravi Kumar Meena</strong> respects your privacy and is committed to protecting customer data collected during checkout and support.</p>
           <ul>
-            <li><strong>Information Collected:</strong> Basic checkout details such as your name, email address, and phone number required by Cashfree Payments to process the order and deliver the digital product.</li>
-            <li><strong>Payment Security:</strong> We do not store your credit/debit card, UPI, or net-banking credentials on our servers. All transactions are encrypted and handled directly by Cashfree Payments.</li>
+            <li><strong>Information Collected:</strong> Basic checkout details such as your name, email address, and phone number required to process the order and deliver the digital product.</li>
+            <li><strong>Payment Security:</strong> We do not store your credit/debit card, UPI, or net-banking credentials on our servers.</li>
             <li><strong>Data Usage:</strong> Your contact information is used solely for order fulfillment, digital delivery, and customer support. We never sell or rent customer data to third parties.</li>
           </ul>
         `
@@ -585,6 +637,16 @@
             <li><strong>No Refund on Digital Downloads:</strong> Because the <em>100+ Viral Reel Hooks & AI Prompts Pack</em> is an instant-access digital download, all sales are final once payment is completed and access is granted.</li>
             <li><strong>No Cancellations After Payment:</strong> Orders cannot be cancelled once the digital resource link has been issued.</li>
             <li><strong>Duplicate Payment / Access Issue:</strong> If money was debited twice or you did not receive access due to a technical issue, email us at <strong>Cosmofeed9@gmail.com</strong> within 48 hours with your payment reference ID, and we will resolve it or process a valid refund within 5–7 business days.</li>
+          </ul>
+        `
+      },
+      shipping: {
+        title: "Digital Delivery Policy",
+        html: `
+          <p>This storefront sells digital downloadable resources only—no physical goods are shipped.</p>
+          <ul>
+            <li><strong>Delivery Mode:</strong> Instant digital access via payment confirmation redirect and/or email.</li>
+            <li><strong>Delivery Timeline:</strong> Immediately upon payment success (usually within a few minutes). If delayed, contact <strong>Cosmofeed9@gmail.com</strong> with your payment reference ID.</li>
           </ul>
         `
       },
@@ -603,7 +665,11 @@
     };
 
     function proceedToCheckout() {
-      window.location.href = CASHFREE_PAYMENT_LINK;
+      if (CHECKOUT_URL) {
+        window.location.href = CHECKOUT_URL;
+      } else {
+        document.getElementById("supportSection").scrollIntoView({ behavior: "smooth" });
+      }
     }
 
     function openPolicy(type) {
@@ -622,7 +688,7 @@
       if (e.target.id === "policyModal") closePolicy();
     }
 
-    // Check if returning from Cashfree with ?order_status=PAID
+    // Check if returning with ?order_status=PAID
     (function checkPaymentReturn() {
       const params = new URLSearchParams(window.location.search);
       const status = (params.get("order_status") || "").toUpperCase();
