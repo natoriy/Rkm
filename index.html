@@ -328,25 +328,17 @@
       font-weight: 600;
     }
 
-    .buy-btn {
-      background: #0f172a;
-      color: #ffffff;
-      border: none;
-      border-radius: 12px;
-      padding: 14px 24px;
-      font-family: inherit;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
+    .rzp-btn-wrap {
+      display: flex;
       align-items: center;
-      justify-content: center;
-      transition: opacity 0.15s ease;
+      justify-content: flex-end;
+      flex-shrink: 0;
     }
 
-    .buy-btn:hover {
-      opacity: 0.92;
+    .rzp-btn-wrap form {
+      margin: 0;
+      display: flex;
+      align-items: center;
     }
 
     /* Post-Payment Unlock Banner */
@@ -578,14 +570,16 @@
     </div>
   </div>
 
-  <!-- Sticky Bottom Buy Bar -->
+  <!-- Sticky Bottom Buy Bar with Razorpay Payment Button -->
   <div class="sticky-bar">
     <div class="sticky-inner">
       <div class="sticky-price">
         <span>₹99 <small style="font-size: 13px; color: #94a3b8; text-decoration: line-through; font-weight: 500;">₹499</small></span>
         <span>One-Time Payment • Instant Access</span>
       </div>
-      <button id="buyNowBtn" type="button" class="buy-btn" onclick="proceedToCheckout()">Buy Now • ₹99</button>
+      <div class="rzp-btn-wrap">
+        <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_UAG4JgHGYourIH" async> </script> </form>
+      </div>
     </div>
   </div>
 
@@ -601,8 +595,6 @@
   </div>
 
   <script>
-    // Gateway approval ke baad yahan apna live checkout URL daal sakte hain; abhi khaali rakha gaya hai
-    const CHECKOUT_URL = "";
     const DELIVERY_PDF_LINK = "https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk";
 
     const POLICIES = {
@@ -663,14 +655,6 @@
         `
       }
     };
-
-    function proceedToCheckout() {
-      if (CHECKOUT_URL) {
-        window.location.href = CHECKOUT_URL;
-      } else {
-        document.getElementById("supportSection").scrollIntoView({ behavior: "smooth" });
-      }
-    }
 
     function openPolicy(type) {
       const data = POLICIES[type];
