@@ -2,687 +2,1311 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Indian 2026 - Premium Video Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Montserrat:ital,wght@0,800;0,900;1,900&display=swap" rel="stylesheet">
+
+  <script>
+    // ==========================================
+    // LOCKED CONFIG (Apoem Link + ₹49 + banner.PNG + Preview.png)
+    // ==========================================
+    const SITE_CONFIG = {
+      checkoutUrl: "https://superprofile.bio/vp/Apoem?checkout=true",
+      deliveryLinkBase64: "aHR0cHM6Ly9kcml2ZS5nb29nbGUuY29t", // https://drive.google.com
+      salePriceText: "₹49",
+      mrpPriceText: "₹699",
+      numericAmount: 49,
+      heroBannerUrl: "banner.PNG",
+      previewUrl: "Preview.png",
+      pixelIds: [
+        "1772759943801625",
+        "2359502918180205",
+        "1921547002553870",
+        "2703122303466655"
+      ]
+    };
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    const uniquePixels = [...new Set(SITE_CONFIG.pixelIds.map(id => String(id).trim()).filter(Boolean))];
+    uniquePixels.forEach(function(id) {
+      fbq('init', id);
+    });
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1772759943801625&ev=PageView&noscript=1" />
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2359502918180205&ev=PageView&noscript=1" />
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1921547002553870&ev=PageView&noscript=1" />
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2703122303466655&ev=PageView&noscript=1" />
+  </noscript>
+
   <style>
     :root {
-      --bg: #f4f6fb;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --primary: #0f172a;
-      --accent: #2563eb;
-      --green: #15803d;
-      --green-bg: #dcfce7;
+      --bg-dark: #0b0204;
+      --card-bg: #180509;
+      --crimson: #ff1e38;
+      --crimson-bright: #ff334b;
+      --border-crimson: rgba(255, 42, 67, 0.55);
+      --gold: #f5b935;
+      --gold-light: #ffe07d;
+      --text-white: #ffffff;
+      --text-muted: #d6c3c7;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      -webkit-tap-highlight-color: transparent;
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding-bottom: 96px;
-    }
-
-    .container {
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 16px;
-    }
-
-    .top-offer-bar {
-      background: #0f172a;
-      color: #ffffff;
-      text-align: center;
-      font-size: 12.5px;
-      font-weight: 700;
-      padding: 8px 14px;
-      border-radius: 12px;
-      margin-bottom: 14px;
-      letter-spacing: 0.2px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px;
-      margin-bottom: 16px;
-      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
-    }
-
-    .banner-wrap {
-      overflow: hidden;
-      padding: 0;
-    }
-
-    .banner-img {
-      width: 100%;
-      display: block;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-      background: #0f172a;
-    }
-
-    .banner-content {
-      padding: 20px;
-    }
-
-    .badge-row {
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      font-family: 'Inter', sans-serif;
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
+      justify-content: center;
+      min-height: 100vh;
+      overflow-x: hidden;
     }
 
-    .badge {
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
+    .app-container {
+      width: 100%;
+      max-width: 440px;
+      background: var(--bg-dark);
+      position: relative;
+      padding-bottom: 104px;
+      box-shadow: 0 0 55px rgba(255, 30, 56, 0.16);
+    }
+
+    /* Post-Payment Only View */
+    .post-payment-only-screen {
+      display: none;
+      width: 100%;
+      max-width: 440px;
+      min-height: 100vh;
+      padding: 28px 18px;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 25%, rgba(16, 185, 129, 0.18), rgba(11, 2, 4, 0.98));
+    }
+
+    body.payment-success-mode .app-container,
+    body.payment-success-mode .buyer-toast,
+    body.payment-success-mode .sticky-bottom-bar {
+      display: none !important;
+    }
+
+    body.payment-success-mode .post-payment-only-screen {
+      display: flex !important;
+    }
+
+    .unlock-card {
+      width: 100%;
+      background: linear-gradient(135deg, #052e16 0%, #064e3b 100%);
+      border: 2px solid #22c55e;
+      border-radius: 22px;
+      padding: 26px 20px;
+      text-align: center;
+      box-shadow: 0 0 34px rgba(34, 197, 94, 0.35);
+    }
+
+    .unlock-badge {
+      display: inline-block;
+      background: #22c55e;
+      color: #052e16;
+      font-size: 11.5px;
+      font-weight: 900;
+      padding: 5px 14px;
       border-radius: 999px;
-      background: #eff6ff;
-      color: var(--accent);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
     }
 
-    .badge.green {
-      background: var(--green-bg);
-      color: var(--green);
+    .unlock-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 8px;
     }
 
-    h1 {
-      font-size: 24px;
-      font-weight: 800;
-      line-height: 1.25;
-      margin-bottom: 10px;
-      color: var(--text);
+    .unlock-sub {
+      font-size: 13.5px;
+      color: #d1fae5;
+      margin-bottom: 20px;
+      line-height: 1.5;
     }
 
-    .subtitle {
+    .drive-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: #16a34a;
+      color: #ffffff;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
       font-size: 15px;
-      color: var(--muted);
-      margin-bottom: 16px;
+      font-weight: 900;
+      padding: 15px 20px;
+      border-radius: 999px;
+      border: 1.5px solid #86efac;
+      box-shadow: 0 6px 22px rgba(22, 163, 74, 0.5);
     }
 
-    .creator-bar {
+    /* Hero Section */
+    .hero-wrapper {
+      position: relative;
+      width: 100%;
+      padding: 16px 18px 20px;
+      background: radial-gradient(circle at 75% 20%, rgba(210, 20, 45, 0.38), rgba(11, 2, 4, 0.98));
+      overflow: hidden;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .top-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
+      margin-bottom: 14px;
     }
 
-    .creator-info {
+    .brand-left {
       display: flex;
       align-items: center;
       gap: 10px;
     }
 
-    .avatar {
+    .play-logo {
       width: 40px;
       height: 40px;
-      border-radius: 50%;
-      background: #0f172a;
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 14px;
+      background: linear-gradient(135deg, #ff2a43, #b80b20);
+      border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
+      box-shadow: 0 4px 15px rgba(255, 30, 56, 0.5);
     }
 
-    .creator-name {
-      font-size: 14px;
-      font-weight: 700;
+    .brand-text {
+      line-height: 1.05;
     }
 
-    .creator-role {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .price-pill {
-      text-align: right;
-    }
-
-    .price-now {
-      font-size: 23px;
-      font-weight: 800;
-      color: var(--text);
-    }
-
-    .price-old {
-      font-size: 13px;
-      color: #94a3b8;
-      text-decoration: line-through;
-      margin-left: 4px;
-    }
-
-    h2 {
+    .brand-text .title {
       font-size: 18px;
       font-weight: 800;
-      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .brand-text .year {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    .premium-pill {
+      background: rgba(24, 5, 9, 0.9);
+      border: 1.5px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 6px 15px;
+      border-radius: 999px;
+      box-shadow: 0 0 14px rgba(245, 185, 53, 0.25);
+    }
+
+    .banner-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1.5px solid var(--border-crimson);
+      margin-bottom: 14px;
+      background: linear-gradient(135deg, #2b070e 0%, #4d0c18 50%, #190307 100%);
+      box-shadow: 0 8px 24px rgba(255, 30, 56, 0.25);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .banner-frame img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .banner-fallback {
+      padding: 20px 16px;
+      text-align: center;
+      display: none;
+    }
+
+    .banner-fallback.show {
+      display: block;
+    }
+
+    .banner-fallback-tag {
+      display: inline-block;
+      background: var(--gold);
+      color: #140900;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .banner-fallback-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+
+    .timer-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(90deg, rgba(255, 30, 56, 0.18), rgba(245, 185, 53, 0.16));
+      border: 1px solid rgba(245, 185, 53, 0.55);
+      border-radius: 12px;
+      padding: 9px 14px;
+      margin-bottom: 14px;
+    }
+
+    .timer-label {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ff2a43;
+      box-shadow: 0 0 8px #ff2a43;
+      animation: blinkDot 1s infinite;
+    }
+
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+
+    .timer-boxes {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 14px;
+      color: #ffffff;
+    }
+
+    .t-box {
+      background: #2b070e;
+      border: 1px solid var(--gold);
+      padding: 3px 7px;
+      border-radius: 6px;
+      min-width: 30px;
+      text-align: center;
+      color: var(--gold-light);
+    }
+
+    .badge-group {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .crown-icon {
+      margin-left: 16px;
+      margin-bottom: -2px;
+      filter: drop-shadow(0 2px 6px rgba(245, 185, 53, 0.5));
+    }
+
+    .lang-pill {
+      background: rgba(24, 15, 4, 0.85);
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 18px;
+      border-radius: 999px;
+      box-shadow: 0 0 12px rgba(245, 185, 53, 0.25);
+    }
+
+    .main-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 36px;
+      line-height: 1.05;
+      letter-spacing: -0.4px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.85);
+    }
+
+    .main-headline .white-line {
+      display: block;
+      color: #ffffff;
+    }
+
+    .main-headline .red-italic {
+      display: block;
+      font-style: italic;
+      color: var(--crimson-bright);
+      text-shadow: 0 0 22px rgba(255, 30, 56, 0.55);
     }
 
     .feature-list {
       list-style: none;
-      display: grid;
-      gap: 12px;
-    }
-
-    .feature-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 14.5px;
-      color: #1e293b;
-    }
-
-    .check {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: var(--green-bg);
-      color: var(--green);
-      font-weight: 800;
-      font-size: 13px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .steps {
-      display: grid;
-      gap: 10px;
-      margin-top: 8px;
-    }
-
-    .step-item {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 14px;
-    }
-
-    .step-item strong {
-      color: var(--accent);
-    }
-
-    .faq-item {
-      border-bottom: 1px solid var(--border);
-      padding: 12px 0;
-    }
-
-    .faq-item:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .faq-q {
-      font-size: 14.5px;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .faq-a {
-      font-size: 13.5px;
-      color: var(--muted);
-    }
-
-    .policy-summary-grid {
-      display: grid;
-      gap: 10px;
-      margin: 12px 0 14px;
-    }
-
-    .policy-box {
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 13px;
-      color: #334155;
-    }
-
-    .policy-box strong {
-      color: var(--text);
-      display: block;
-      margin-bottom: 3px;
-    }
-
-    .policy-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-top: 10px;
-    }
-
-    .policy-btn {
-      background: none;
-      border: none;
-      color: var(--accent);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      text-decoration: underline;
-    }
-
-    .footer-note {
-      text-align: center;
-      font-size: 12.5px;
-      color: var(--muted);
-      margin-top: 10px;
-    }
-
-    .sticky-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: #ffffff;
-      border-top: 1px solid var(--border);
-      padding: 12px 16px;
-      z-index: 50;
-      box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
-    }
-
-    .sticky-inner {
-      max-width: 680px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .sticky-price {
       display: flex;
       flex-direction: column;
-    }
-
-    .sticky-price span:first-child {
-      font-size: 20px;
-      font-weight: 800;
-      line-height: 1.1;
-    }
-
-    .sticky-price span:last-child {
-      font-size: 12px;
-      color: var(--green);
-      font-weight: 600;
-    }
-
-    .rzp-btn-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      flex-shrink: 0;
-    }
-
-    .rzp-btn-wrap form {
-      margin: 0;
-      display: flex;
-      align-items: center;
-    }
-
-    /* Post-Payment Unlock Banner */
-    .unlock-box {
-      display: none;
-      background: #ecfdf5;
-      border: 1.5px solid #10b981;
-      border-radius: 16px;
-      padding: 18px;
-      margin-bottom: 16px;
-    }
-
-    .unlock-box h3 {
-      color: #065f46;
-      font-size: 17px;
+      gap: 13px;
       margin-bottom: 6px;
     }
 
-    .unlock-box p {
-      color: #047857;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .download-btn {
-      display: inline-block;
-      background: #059669;
-      color: #ffffff;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-size: 14px;
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
       font-weight: 700;
-      text-decoration: none;
+      color: #ffffff;
     }
 
-    /* Modal */
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.6);
-      z-index: 100;
+    .feature-icon {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff2a43, #b80b20);
+      display: flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      box-shadow: 0 0 12px rgba(255, 30, 56, 0.6);
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-card {
-      background: #ffffff;
-      max-width: 560px;
-      width: 100%;
-      max-height: 82vh;
-      overflow-y: auto;
-      border-radius: 16px;
-      padding: 22px;
+    .body-section {
+      padding: 0 16px;
       position: relative;
+      z-index: 3;
     }
 
-    .modal-header {
+    /* 16:10 Preview Card */
+    .preview-card {
+      background: linear-gradient(180deg, #1b0509 0%, #100305 100%);
+      border: 1.5px solid var(--border-crimson);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 18px;
+      box-shadow: 0 0 20px rgba(255, 30, 56, 0.18);
+    }
+
+    .preview-label {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .preview-img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      display: block;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid rgba(245, 185, 53, 0.35);
+      background: #140307;
+    }
+
+    .trust-strip {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 12px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #1b0509 0%, #100305 100%);
+      border: 1.5px solid var(--border-crimson);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      box-shadow: 0 0 20px rgba(255, 30, 56, 0.18);
     }
 
-    .close-btn {
-      background: #f1f5f9;
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: #ffffff;
+    }
+
+    .trust-divider {
+      width: 1px;
+      height: 18px;
+      background: rgba(255, 42, 67, 0.35);
+    }
+
+    .price-card {
+      background: linear-gradient(135deg, #1c050a 0%, #100205 100%);
+      border: 1.8px solid var(--crimson-bright);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 0 28px rgba(255, 30, 56, 0.25);
+    }
+
+    .price-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .price-left {
+      flex: 1;
+      padding-right: 12px;
+    }
+
+    .price-left p {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14.5px;
+      font-weight: 900;
+      line-height: 1.25;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    .price-left .highlight-gold {
+      color: var(--gold);
+    }
+
+    .price-divider {
+      width: 1.5px;
+      height: 76px;
+      background: linear-gradient(180deg, transparent, var(--gold), transparent);
+      margin-right: 16px;
+    }
+
+    .price-right {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 110px;
+    }
+
+    .just-at-badge {
+      background: linear-gradient(180deg, #ffe07d 0%, #f5b935 100%);
+      color: #140900;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 3px 12px;
+      border-radius: 6px;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+      box-shadow: 0 2px 10px rgba(245, 185, 53, 0.4);
+    }
+
+    .mrp-cut {
+      font-size: 15px;
+      font-weight: 800;
+      color: #b59ea3;
+      text-decoration: line-through;
+      margin-bottom: 2px;
+    }
+
+    .price-amount {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 40px;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1;
+      text-shadow: 0 0 15px rgba(245, 185, 53, 0.35);
+    }
+
+    .tap-pointer-label {
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    @property --border-angle {
+      syntax: "<angle>";
+      inherits: true;
+      initial-value: 0deg;
+    }
+
+    @keyframes spinBorder {
+      to {
+        --border-angle: 360deg;
+      }
+    }
+
+    .cta-running-border {
+      position: relative;
+      border-radius: 16px;
+      padding: 3.5px;
+      background: conic-gradient(
+        from var(--border-angle),
+        #064e3b 0deg,
+        #10b981 90deg,
+        #ffffff 145deg,
+        #f5b935 200deg,
+        #10b981 280deg,
+        #064e3b 360deg
+      );
+      animation: spinBorder 2.2s linear infinite;
+      box-shadow: 0 0 26px rgba(16, 185, 129, 0.5), 0 0 14px rgba(245, 185, 53, 0.35);
+    }
+
+    .cta-btn-main {
+      width: 100%;
+      background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+      color: #ffffff;
       border: none;
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      font-size: 18px;
+      border-radius: 13px;
+      padding: 15px 18px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: 0.4px;
       cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
     }
 
-    .modal-body p,
-    .modal-body li {
+    .steps-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .step-card {
+      flex: 1;
+      background: linear-gradient(180deg, #1b0509 0%, #0f0205 100%);
+      border: 1px solid rgba(255, 42, 67, 0.45);
+      border-radius: 14px;
+      padding: 14px 6px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    }
+
+    .step-icon-box {
+      width: 36px;
+      height: 36px;
+      margin: 0 auto 8px;
+      border-radius: 10px;
+      background: rgba(255, 30, 56, 0.16);
+      border: 1px solid rgba(255, 42, 67, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+    }
+
+    .step-card.active-step .step-icon-box {
+      background: var(--crimson);
+      color: #ffffff;
+      border-radius: 50%;
+      box-shadow: 0 0 14px rgba(255, 30, 56, 0.65);
+    }
+
+    .step-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.2;
+      margin-bottom: 3px;
+    }
+
+    .step-sub {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      line-height: 1.2;
+    }
+
+    .step-arrow {
+      color: var(--gold);
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .security-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .sec-box {
+      background: #140307;
+      border: 1px solid rgba(255, 42, 67, 0.35);
+      border-radius: 12px;
+      padding: 10px 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .sec-box svg {
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+
+    .sec-text {
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #f0e1e4;
+    }
+
+    .info-note-box {
+      background: #140307;
+      border: 1px dashed rgba(245, 185, 53, 0.55);
+      border-radius: 12px;
+      padding: 12px;
+      text-align: center;
+      font-size: 12px;
+      color: #f0e1e4;
+      margin-bottom: 16px;
+      line-height: 1.45;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 11.5px;
+      color: #8c7378;
+      padding-top: 4px;
+    }
+
+    .buyer-toast {
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      bottom: 88px;
+      width: calc(100% - 32px);
+      max-width: 408px;
+      background: rgba(24, 5, 9, 0.96);
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.85);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+      z-index: 998;
+    }
+
+    .buyer-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .buyer-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--crimson), var(--gold));
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .buyer-info {
+      font-size: 11.5px;
+      line-height: 1.25;
+      color: #ffffff;
+    }
+
+    .buyer-info span {
+      color: #4ade80;
+      font-weight: 800;
+    }
+
+    .buyer-time {
+      font-size: 10px;
+      color: var(--text-muted);
+    }
+
+    .sticky-bottom-bar {
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 0;
+      width: 100%;
+      max-width: 440px;
+      background: rgba(16, 3, 6, 0.97);
+      backdrop-filter: blur(10px);
+      border-top: 1.5px solid var(--crimson-bright);
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 999;
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.88);
+    }
+
+    .sticky-price-group {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+
+    .sticky-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .sticky-sale {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 23px;
+      font-weight: 900;
+      color: #ffffff;
+    }
+
+    .sticky-mrp {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #b59ea3;
+      text-decoration: line-through;
+    }
+
+    .sticky-note {
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--gold);
+    }
+
+    .sticky-cta-wrap {
+      flex: 1;
+    }
+
+    .sticky-cta-wrap .cta-running-border {
+      border-radius: 12px;
+      padding: 3px;
+    }
+
+    .sticky-cta-wrap .cta-btn-main {
+      border-radius: 9px;
+      padding: 11px 14px;
       font-size: 13.5px;
-      color: #334155;
-      margin-bottom: 10px;
-    }
-
-    .modal-body ul {
-      padding-left: 18px;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="top-offer-bar">
-      80% OFF LAUNCH PRICE • ₹99 ONLY (MRP ₹499) • INSTANT DIGITAL ACCESS
+  <!-- Post-Payment Only Screen -->
+  <div class="post-payment-only-screen">
+    <div id="bundleUnlockCard" class="unlock-card">
+      <span class="unlock-badge">Payment Verified</span>
+      <div class="unlock-title">Access Unlocked!</div>
+      <div class="unlock-sub">
+        Aapka payment successful ho gaya hai. Neeche button par click karke apna bundle open karein:
+      </div>
+      <a id="unlockedDriveLink" href="https://drive.google.com" target="_blank" rel="noopener noreferrer" class="drive-btn">
+        <span>OPEN GOOGLE DRIVE BUNDLE</span>
+        <span>→</span>
+      </a>
     </div>
+  </div>
 
-    <!-- Auto-shown when redirected with ?order_status=PAID -->
-    <div id="unlockBox" class="unlock-box">
-      <h3>Payment Confirmed! Instant Access Unlocked</h3>
-      <p>Thank you for purchasing the <strong>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</strong>. Click below to open/download your PDF pack.</p>
-      <a id="deliveryLinkBtn" href="https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk" target="_blank" rel="noopener" class="download-btn">Open / Download PDF Pack</a>
-    </div>
-
-    <!-- Hero Card -->
-    <div class="card banner-wrap">
-      <img
-        src="banner.png"
-        alt="100+ Viral Reel Hooks & AI Prompts Pack"
-        class="banner-img"
-        onerror="this.style.display='none'"
-      />
-      <div class="banner-content">
-        <div class="badge-row">
-          <span class="badge">DIGITAL PDF + AI PROMPTS</span>
-          <span class="badge green">INSTANT ACCESS</span>
-        </div>
-        <h1>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</h1>
-        <p class="subtitle">
-          104+ ready-to-use Hindi/Hinglish reel hooks aur copy-paste AI prompts—jisse aap sirf 10 minute mein script ready kar saken.
-        </p>
-
-        <div class="creator-bar">
-          <div class="creator-info">
-            <div class="avatar">RM</div>
-            <div>
-              <div class="creator-name">Ravi Kumar Meena</div>
-              <div class="creator-role">Digital Creator & Resource Publisher</div>
+  <div class="app-container">
+    <div class="hero-wrapper">
+      <div class="hero-content">
+        <div class="top-bar">
+          <div class="brand-left">
+            <div class="play-logo">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#ffffff">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <div class="title">Indian</div>
+              <div class="year">2026</div>
             </div>
           </div>
-          <div class="price-pill">
-            <span class="price-now">₹99</span>
-            <span class="price-old">₹499</span>
+          <div class="premium-pill">Premium</div>
+        </div>
+
+        <div class="banner-frame">
+          <img
+            id="heroImg"
+            src="banner.PNG"
+            alt="Indian 2026 Video Collection Banner"
+            onerror="this.style.display='none'; document.getElementById('bannerFallback').classList.add('show');"
+          />
+          <div id="bannerFallback" class="banner-fallback">
+            <span class="banner-fallback-tag">INSTANT BUNDLE ACCESS</span>
+            <div class="banner-fallback-title">INDIAN 2026 VIR@L MM$ VIDEOS</div>
           </div>
         </div>
-      </div>
-    </div>
 
-    <!-- What You Get -->
-    <div class="card">
-      <h2>What You Get Inside This Pack</h2>
-      <ul class="feature-list">
-        <li>
-          <span class="check">✓</span>
-          <div><strong>104+ Hindi/Hinglish Opening Hooks:</strong> Tech & AI tools, creator growth, mistakes & myths, comparisons, aur quick wins ke ready-to-use hooks.</div>
-        </li>
-        <li>
-          <span class="check">✓</span>
-          <div><strong>Copy-Paste AI Script Prompts:</strong> Ready prompts jo 30–35 second reel scripts, hook variations, mistake-vs-fix scripts, aur 7-day plans nikal kar dete hain.</div>
-        </li>
-        <li>
-          <span class="check">✓</span>
-          <div><strong>10-Minute Script Workflow:</strong> Hook chunein, AI prompt fill karein, script bol kar check karein, aur shoot/post ke liye ready karein.</div>
-        </li>
-        <li>
-          <span class="check">✓</span>
-          <div><strong>Instant Digital Delivery:</strong> Payment complete hote hi turant PDF / drive access ke zariye file open aur use karein.</div>
-        </li>
-      </ul>
-    </div>
-
-    <!-- How It Works -->
-    <div class="card">
-      <h2>10-Minute Script System (Kaise Use Karein)</h2>
-      <div class="steps">
-        <div class="step-item"><strong>Step 1:</strong> Niche ke hisaab se pack mein se ek viral opening hook chunein.</div>
-        <div class="step-item"><strong>Step 2:</strong> Matching AI prompt copy karein aur apna topic aur target audience fill karein.</div>
-        <div class="step-item"><strong>Step 3:</strong> Generated script ko ek baar bol kar check karein aur shoot/post karein.</div>
-      </div>
-    </div>
-
-    <!-- FAQs -->
-    <div class="card">
-      <h2>Frequently Asked Questions (FAQs)</h2>
-      <div class="faq-item">
-        <div class="faq-q">Payment ke baad mujhe pack kaise milega?</div>
-        <div class="faq-a">Payment complete hote hi aapko turant access / download link mil jayega, jisse aap PDF aur prompts ko open aur use kar sakte hain.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Kya yeh hooks aur prompts Hindi/Hinglish mein hain?</div>
-        <div class="faq-a">Haan, hooks natural Hindi/Hinglish mein hain aur AI prompts ko aap apne topic aur audience ke hisaab se easily fill aur customize kar sakte hain.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Kya isme koi monthly subscription ya hidden charge hai?</div>
-        <div class="faq-a">Nahi, yeh sirf ₹99 ka one-time payment hai—koi recurring ya monthly charge nahi hai.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Kya main ise apne phone ya laptop dono par use kar sakta hoon?</div>
-        <div class="faq-a">Haan, aap mobile aur desktop dono par file open karke hooks aur prompts copy-paste kar sakte hain.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Kya payment ke baad refund milega?</div>
-        <div class="faq-a">Kyunki yeh ek instant-access digital resource hai, payment aur delivery ke baad refund applicable nahi hota.</div>
-      </div>
-    </div>
-
-    <!-- Support & Legal Policies -->
-    <div id="supportSection" class="card">
-      <h2>Support & Legal Policies</h2>
-      <p style="font-size: 13.5px; color: var(--muted);">
-        Sold & Managed by <strong>Ravi Kumar Meena</strong> (Jaipur, Rajasthan, India)<br />
-        Customer Support Email: <a href="mailto:Cosmofeed9@gmail.com" style="color: var(--accent);">Cosmofeed9@gmail.com</a><br />
-        Price: <strong>₹99 (INR)</strong> One-Time Payment • Delivery: <strong>Instant Digital Access</strong>
-      </p>
-
-      <div class="policy-summary-grid">
-        <div class="policy-box">
-          <strong>Digital Delivery Policy</strong>
-          Physical shipping nahi hoti; payment confirmation ke baad instant digital PDF/drive link milta hai.
+        <div class="timer-strip">
+          <div class="timer-label">
+            <span class="live-dot"></span>
+            <span>OFFER ENDS IN:</span>
+          </div>
+          <div class="timer-boxes">
+            <span class="t-box" id="tMin">14</span>:
+            <span class="t-box" id="tSec">59</span>
+          </div>
         </div>
-        <div class="policy-box">
-          <strong>Refund & Return Policy</strong>
-          Digital product access ke baad general refund nahi milta; duplicate charge ya delivery issue par 48 hours ke andar support milta hai.
+
+        <div class="badge-group">
+          <svg class="crown-icon" width="22" height="18" viewBox="0 0 24 24" fill="#f5b935">
+            <path d="M2 19h20v2H2v-2zm1.5-11L8 12l4-7 4 7 4.5-4-1.5 9H5L3.5 8z"/>
+          </svg>
+          <div class="lang-pill">Hindi</div>
+        </div>
+
+        <h1 class="main-headline">
+          <span class="white-line">INDIAN</span>
+          <span class="red-italic">VIR@L MM$</span>
+          <span class="white-line">VIDEOS</span>
+        </h1>
+
+        <ul class="feature-list">
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span>Latest &amp; Viral Indian Videos</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="#ffffff"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+            </span>
+            <span>Exclusive Private Collection</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="#ffffff"><path d="M17.65 6.35A7.958 7.958 0 0012 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08A5.99 5.99 0 0112 18c-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+            </span>
+            <span>Bh@bhi MM$</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="#ffffff"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+            </span>
+            <span>C0llege G!rl MM$</span>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon" style="font-size: 9px; font-weight: 900; letter-spacing: -0.3px;">
+              HD
+            </span>
+            <span>C3lebrity MM$</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="body-section">
+      <!-- 16:10 Bundle Preview Section -->
+      <div class="preview-card" id="previewSection">
+        <div class="preview-label">Bundle Preview</div>
+        <img
+          id="previewImg"
+          class="preview-img"
+          src="Preview.png"
+          alt="Bundle Preview"
+          onerror="document.getElementById('previewSection').style.display='none';"
+        />
+      </div>
+
+      <div class="trust-strip">
+        <div class="trust-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f5b935" stroke-width="2.5">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+          <span>GENUINE</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f5b935" stroke-width="2.8">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+          <span>VERIFIED</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#f5b935">
+            <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2z"/>
+          </svg>
+          <span>PRIVATE</span>
         </div>
       </div>
 
-      <div class="policy-links">
-        <button class="policy-btn" onclick="openPolicy('terms')">Terms & Conditions</button>
-        <button class="policy-btn" onclick="openPolicy('privacy')">Privacy Policy</button>
-        <button class="policy-btn" onclick="openPolicy('refund')">Refund & Cancellation Policy</button>
-        <button class="policy-btn" onclick="openPolicy('shipping')">Digital Delivery Policy</button>
-        <button class="policy-btn" onclick="openPolicy('contact')">Contact Us</button>
+      <div class="price-card" id="mainCheckoutBox">
+        <div class="price-top-row">
+          <div class="price-left">
+            <p>
+              GET FULL<br>
+              ACCESS<br>
+              OF FULL<br>
+              VIDEOS <span class="highlight-gold">MM$<br>HINDI</span>
+            </p>
+          </div>
+          <div class="price-divider"></div>
+          <div class="price-right">
+            <span class="just-at-badge">JUST AT</span>
+            <span class="mrp-cut" id="mrpDisplay">₹699</span>
+            <span class="price-amount" id="priceDisplay">₹49</span>
+          </div>
+        </div>
+
+        <div class="tap-pointer-label">&#9660; TAP BUTTON BELOW TO PAY &amp; UNLOCK &#9660;</div>
+
+        <div class="cta-running-border">
+          <button type="button" class="cta-btn-main" onclick="triggerDirectCheckout()">
+            <span>BUY NOW AT ₹49</span>
+            <span>→</span>
+          </button>
+        </div>
       </div>
-      <div class="footer-note">
-        Digital resource storefront managed by Ravi Kumar Meena. All prices are in INR (₹).
+
+      <div class="steps-row">
+        <div class="step-card">
+          <div class="step-icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="2" y="5" width="20" height="14" rx="2"/>
+              <line x1="2" y1="10" x2="22" y2="10"/>
+            </svg>
+          </div>
+          <div class="step-title" id="stepPriceText">Pay ₹49</div>
+          <div class="step-sub">(Instant<br>Checkout)</div>
+        </div>
+
+        <span class="step-arrow">&rarr;</span>
+
+        <div class="step-card active-step">
+          <div class="step-icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </div>
+          <div class="step-title">Payment<br>Successful</div>
+        </div>
+
+        <span class="step-arrow">&rarr;</span>
+
+        <div class="step-card">
+          <div class="step-icon-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+            </svg>
+          </div>
+          <div class="step-title">Bundle<br>Access</div>
+          <div class="step-sub">(Instant)</div>
+        </div>
+      </div>
+
+      <div class="security-row">
+        <div class="sec-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="2" y="5" width="20" height="14" rx="2"/>
+            <line x1="2" y1="10" x2="22" y2="10"/>
+          </svg>
+          <div class="sec-text">Secure Checkout</div>
+        </div>
+
+        <div class="sec-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2z"/>
+          </svg>
+          <div class="sec-text">100% Private &amp; Secure</div>
+        </div>
+
+        <div class="sec-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+          </svg>
+          <div class="sec-text">Instant Unlock</div>
+        </div>
+      </div>
+
+      <div class="info-note-box">
+        Payment complete hote hi aapka bundle access link turant unlock ho jayega.
+      </div>
+
+      <div class="footer">
+        &copy; 2026 Indian 2026. All rights reserved.
       </div>
     </div>
   </div>
 
-  <!-- Sticky Bottom Buy Bar with Razorpay Payment Button -->
-  <div class="sticky-bar">
-    <div class="sticky-inner">
-      <div class="sticky-price">
-        <span>₹99 <small style="font-size: 13px; color: #94a3b8; text-decoration: line-through; font-weight: 500;">₹499</small></span>
-        <span>One-Time Payment • Instant Access</span>
-      </div>
-      <div class="rzp-btn-wrap">
-        <form><script src="https://checkout.razorpay.com/v1/payment-button.js" data-payment_button_id="pl_UAG4JgHGYourIH" async> </script> </form>
-      </div>
+  <!-- Live Recent Buyer Notification Toast -->
+  <div id="buyerToast" class="buyer-toast">
+    <div class="buyer-avatar" id="buyerInitial">A</div>
+    <div>
+      <div class="buyer-info" id="buyerText">Abhi Amit (Jaipur) ne <span>₹49 ka bundle khareeda</span></div>
+      <div class="buyer-time" id="buyerTime">Just now • Verified Order</div>
     </div>
   </div>
 
-  <!-- Policy Modal -->
-  <div id="policyModal" class="modal-backdrop" onclick="closeModalOnBackdrop(event)">
-    <div class="modal-card">
-      <div class="modal-header">
-        <h3 id="modalTitle" style="font-size: 17px; font-weight: 800;">Policy</h3>
-        <button class="close-btn" onclick="closePolicy()">&times;</button>
+  <!-- Sticky Bottom Bar -->
+  <div class="sticky-bottom-bar">
+    <div class="sticky-price-group">
+      <div class="sticky-price-row">
+        <span class="sticky-sale" id="stickySalePrice">₹49</span>
+        <span class="sticky-mrp" id="stickyMrpPrice">₹699</span>
       </div>
-      <div id="modalBody" class="modal-body"></div>
+      <span class="sticky-note">93% OFF • Instant Access</span>
+    </div>
+    <div class="sticky-cta-wrap">
+      <div class="cta-running-border">
+        <button type="button" class="cta-btn-main" onclick="triggerDirectCheckout()">
+          <span>BUY NOW</span>
+          <span>→</span>
+        </button>
+      </div>
     </div>
   </div>
 
   <script>
-    const DELIVERY_PDF_LINK = "https://drive.google.com/file/d/1UZCLvpKiy9wTfO1KzyxfPtlsO2_SGxy2/view?usp=drivesdk";
+    const PURCHASE_FIRED_KEY = "a2zcontent_purchase_tracked_v1";
+    let isRedirectingToCheckout = false;
 
-    const POLICIES = {
-      terms: {
-        title: "Terms & Conditions",
-        html: `
-          <p>Welcome to the digital storefront operated by <strong>Ravi Kumar Meena</strong>. By accessing this website and purchasing the <strong>100+ Viral Reel Hooks & AI Prompts Pack (10-Min Script System)</strong>, you agree to the following terms:</p>
-          <ul>
-            <li><strong>Digital Product License:</strong> This product is a downloadable digital resource (PDF & prompt guide) licensed for individual/personal creator use. Reselling, redistributing, or sharing the raw file or access link publicly is prohibited.</li>
-            <li><strong>Pricing & Payment:</strong> The product price is ₹99 (INR) as a one-time payment (discounted from MRP ₹499).</li>
-            <li><strong>Delivery:</strong> Upon successful payment confirmation, digital access is provided via redirect link or registered email.</li>
-            <li><strong>Governing Law:</strong> These terms are governed by the laws of India, with jurisdiction in Jaipur, Rajasthan.</li>
-          </ul>
-        `
-      },
-      privacy: {
-        title: "Privacy Policy",
-        html: `
-          <p><strong>Ravi Kumar Meena</strong> respects your privacy and is committed to protecting customer data collected during checkout and support.</p>
-          <ul>
-            <li><strong>Information Collected:</strong> Basic checkout details such as your name, email address, and phone number required to process the order and deliver the digital product.</li>
-            <li><strong>Payment Security:</strong> We do not store your credit/debit card, UPI, or net-banking credentials on our servers.</li>
-            <li><strong>Data Usage:</strong> Your contact information is used solely for order fulfillment, digital delivery, and customer support. We never sell or rent customer data to third parties.</li>
-          </ul>
-        `
-      },
-      refund: {
-        title: "Refund & Cancellation Policy",
-        html: `
-          <p>Please read our Refund & Cancellation Policy carefully before making a purchase:</p>
-          <ul>
-            <li><strong>No Refund on Digital Downloads:</strong> Because the <em>100+ Viral Reel Hooks & AI Prompts Pack</em> is an instant-access digital download, all sales are final once payment is completed and access is granted.</li>
-            <li><strong>No Cancellations After Payment:</strong> Orders cannot be cancelled once the digital resource link has been issued.</li>
-            <li><strong>Duplicate Payment / Access Issue:</strong> If money was debited twice or you did not receive access due to a technical issue, email us at <strong>Cosmofeed9@gmail.com</strong> within 48 hours with your payment reference ID, and we will resolve it or process a valid refund within 5–7 business days.</li>
-          </ul>
-        `
-      },
-      shipping: {
-        title: "Digital Delivery Policy",
-        html: `
-          <p>This storefront sells digital downloadable resources only—no physical goods are shipped.</p>
-          <ul>
-            <li><strong>Delivery Mode:</strong> Instant digital access via payment confirmation redirect and/or email.</li>
-            <li><strong>Delivery Timeline:</strong> Immediately upon payment success (usually within a few minutes). If delayed, contact <strong>Cosmofeed9@gmail.com</strong> with your payment reference ID.</li>
-          </ul>
-        `
-      },
-      contact: {
-        title: "Contact Us",
-        html: `
-          <p>For any questions regarding your order, digital file access, or support, please reach out using the details below:</p>
-          <ul>
-            <li><strong>Business / Merchant Name:</strong> Ravi Kumar Meena</li>
-            <li><strong>Support Email:</strong> Cosmofeed9@gmail.com</li>
-            <li><strong>Location:</strong> Jaipur, Rajasthan, India</li>
-            <li><strong>Support Hours:</strong> Monday to Saturday, 10:00 AM – 6:00 PM IST</li>
-          </ul>
-        `
+    // Apply Config on Load
+    document.getElementById("heroImg").src = SITE_CONFIG.heroBannerUrl;
+    if (SITE_CONFIG.previewUrl) {
+      document.getElementById("previewImg").src = SITE_CONFIG.previewUrl;
+    }
+    document.getElementById("priceDisplay").textContent = SITE_CONFIG.salePriceText;
+    document.getElementById("mrpDisplay").textContent = SITE_CONFIG.mrpPriceText;
+    document.getElementById("stickySalePrice").textContent = SITE_CONFIG.salePriceText;
+    document.getElementById("stickyMrpPrice").textContent = SITE_CONFIG.mrpPriceText;
+    document.getElementById("stepPriceText").textContent = "Pay " + SITE_CONFIG.salePriceText;
+
+    let decodedDriveUrl = "https://drive.google.com";
+    try {
+      decodedDriveUrl = atob(SITE_CONFIG.deliveryLinkBase64) || decodedDriveUrl;
+    } catch (e) {}
+    document.getElementById("unlockedDriveLink").href = decodedDriveUrl;
+
+    function trackMetaEvent(eventName, params = {}, eventOpts = null) {
+      try {
+        if (typeof window.fbq === "function") {
+          if (eventOpts) {
+            window.fbq("track", eventName, params, eventOpts);
+          } else {
+            window.fbq("track", eventName, params);
+          }
+        }
+      } catch (e) {}
+    }
+
+    function triggerDirectCheckout() {
+      if (isRedirectingToCheckout) return;
+      isRedirectingToCheckout = true;
+
+      trackMetaEvent("InitiateCheckout", {
+        value: SITE_CONFIG.numericAmount,
+        currency: "INR",
+        content_name: "Indian 2026 Video Collection"
+      });
+
+      try {
+        window.location.replace(SITE_CONFIG.checkoutUrl);
+      } catch (e) {
+        window.location.href = SITE_CONFIG.checkoutUrl;
       }
-    };
-
-    function openPolicy(type) {
-      const data = POLICIES[type];
-      if (!data) return;
-      document.getElementById("modalTitle").textContent = data.title;
-      document.getElementById("modalBody").innerHTML = data.html;
-      document.getElementById("policyModal").classList.add("open");
     }
 
-    function closePolicy() {
-      document.getElementById("policyModal").classList.remove("open");
+    // 1. Live Countdown Timer (15:00)
+    let totalSeconds = 15 * 60;
+    setInterval(function() {
+      if (totalSeconds <= 0) {
+        totalSeconds = 15 * 60;
+      } else {
+        totalSeconds--;
+      }
+      const mins = String(Math.floor(totalSeconds / 60)).padStart(2, "0");
+      const secs = String(totalSeconds % 60).padStart(2, "0");
+      document.getElementById("tMin").textContent = mins;
+      document.getElementById("tSec").textContent = secs;
+    }, 1000);
+
+    // 2. Live Recent Buyers Social Proof Popups
+    const recentBuyers = [
+      { name: "Amit", city: "Jaipur" },
+      { name: "Vikram", city: "Delhi" },
+      { name: "Rohit", city: "Indore" },
+      { name: "Pooja", city: "Lucknow" },
+      { name: "Sandeep", city: "Kota" },
+      { name: "Anjali", city: "Bhopal" },
+      { name: "Deepak", city: "Patna" },
+      { name: "Neha", city: "Udaipur" },
+      { name: "Karan", city: "Surat" },
+      { name: "Manish", city: "Agra" }
+    ];
+    let buyerIdx = 0;
+    const toastEl = document.getElementById("buyerToast");
+
+    function showNextBuyer() {
+      const b = recentBuyers[buyerIdx % recentBuyers.length];
+      buyerIdx++;
+      document.getElementById("buyerInitial").textContent = b.name.charAt(0);
+      document.getElementById("buyerText").innerHTML =
+        "Abhi " + b.name + " (" + b.city + ") ne <span>" + SITE_CONFIG.salePriceText + " ka bundle khareeda</span>";
+      document.getElementById("buyerTime").textContent = "Just now • Verified Order";
+      toastEl.classList.add("show");
+      setTimeout(function() {
+        toastEl.classList.remove("show");
+      }, 3200);
     }
 
-    function closeModalOnBackdrop(e) {
-      if (e.target.id === "policyModal") closePolicy();
+    setTimeout(showNextBuyer, 2500);
+    setInterval(showNextBuyer, 7500);
+
+    // 3. Payment Return Check + Single-Fire Purchase + Bundle Unlock
+    function readQueryStatusCaseInsensitive(params) {
+      for (const [key, val] of params.entries()) {
+        const k = key.toLowerCase();
+        if (k === "order_status" || k === "status" || k === "txstatus" || k === "payment_status") {
+          return String(val || "").trim().toUpperCase();
+        }
+      }
+      return "";
     }
 
-    // Check if returning with ?order_status=PAID
-    (function checkPaymentReturn() {
+    (function handlePostPaymentPurchase() {
       const params = new URLSearchParams(window.location.search);
-      const status = (params.get("order_status") || "").toUpperCase();
-      if (status === "PAID" || status === "SUCCESS") {
-        const unlockBox = document.getElementById("unlockBox");
-        const deliveryBtn = document.getElementById("deliveryLinkBtn");
-        deliveryBtn.href = DELIVERY_PDF_LINK;
-        unlockBox.style.display = "block";
+      const rawStatus = readQueryStatusCaseInsensitive(params);
+
+      const failedStatuses = new Set([
+        "FAILED",
+        "FAIL",
+        "CANCELLED",
+        "CANCELED",
+        "CANCEL",
+        "USER_DROPPED",
+        "DROPPED",
+        "ERROR",
+        "PENDING",
+        "EXPIRED"
+      ]);
+
+      const paidStatuses = new Set([
+        "PAID",
+        "SUCCESS",
+        "SUCCEEDED",
+        "COMPLETED",
+        "PAYMENT_SUCCESS",
+        "PAYMENT_PAID"
+      ]);
+
+      if (failedStatuses.has(rawStatus) || !paidStatuses.has(rawStatus)) {
+        document.body.classList.remove("payment-success-mode");
+        return;
+      }
+
+      document.body.classList.add("payment-success-mode");
+      document.body.dataset.lockedSuccess = "1";
+
+      const orderRef =
+        params.get("order_id") ||
+        params.get("cf_id") ||
+        params.get("payment_id") ||
+        params.get("link_id") ||
+        "DEFAULT_PAID";
+      const dedupeKey = PURCHASE_FIRED_KEY + "_" + orderRef;
+
+      let alreadyTracked = false;
+      try {
+        alreadyTracked =
+          sessionStorage.getItem(dedupeKey) === "1" ||
+          localStorage.getItem(dedupeKey) === "1";
+      } catch (e) {}
+
+      if (!alreadyTracked) {
+        try {
+          sessionStorage.setItem(dedupeKey, "1");
+          localStorage.setItem(dedupeKey, "1");
+        } catch (e) {}
+
+        trackMetaEvent(
+          "Purchase",
+          {
+            value: SITE_CONFIG.numericAmount,
+            currency: "INR",
+            content_name: "Indian 2026 Video Collection"
+          },
+          { eventID: orderRef }
+        );
+      }
+
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState({}, document.title, window.location.pathname);
       }
     })();
+
+    window.addEventListener("pageshow", function() {
+      const params = new URLSearchParams(window.location.search);
+      const rawStatus = readQueryStatusCaseInsensitive(params);
+      const isPaidParam = [
+        "PAID",
+        "SUCCESS",
+        "SUCCEEDED",
+        "COMPLETED",
+        "PAYMENT_SUCCESS",
+        "PAYMENT_PAID"
+      ].includes(rawStatus);
+
+      if (!isPaidParam && !document.body.dataset.lockedSuccess) {
+        document.body.classList.remove("payment-success-mode");
+      }
+    });
   </script>
 </body>
 </html>
