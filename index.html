@@ -1156,11 +1156,7 @@
         content_name: "Indian 2026 Video Collection"
       });
 
-      try {
-        window.location.replace(SITE_CONFIG.checkoutUrl);
-      } catch (e) {
-        window.location.href = SITE_CONFIG.checkoutUrl;
-      }
+      window.location.href = SITE_CONFIG.checkoutUrl;
     }
 
     // 1. Live Countdown Timer (15:00)
@@ -1292,6 +1288,7 @@
     })();
 
     window.addEventListener("pageshow", function() {
+      isRedirectingToCheckout = false;
       const params = new URLSearchParams(window.location.search);
       const rawStatus = readQueryStatusCaseInsensitive(params);
       const isPaidParam = [
