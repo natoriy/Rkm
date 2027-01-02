@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Indian 2026 - Premium Video Collection</title>
+  <title>Indian 2027 - Premium Video Collection</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Montserrat:ital,wght@0,800;0,900;1,900&display=swap" rel="stylesheet">
@@ -353,13 +353,20 @@
       filter: drop-shadow(0 2px 6px rgba(245, 185, 53, 0.5));
     }
 
+    .lang-pills {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
     .lang-pill {
       background: rgba(24, 15, 4, 0.85);
       border: 1.5px solid var(--gold);
       color: var(--gold);
       font-size: 13px;
       font-weight: 700;
-      padding: 4px 18px;
+      padding: 4px 16px;
       border-radius: 999px;
       box-shadow: 0 0 12px rgba(245, 185, 53, 0.25);
     }
@@ -872,7 +879,7 @@
             </div>
             <div class="brand-text">
               <div class="title">Indian</div>
-              <div class="year">2026</div>
+              <div class="year">2027</div>
             </div>
           </div>
           <div class="premium-pill">Premium</div>
@@ -882,12 +889,12 @@
           <img
             id="heroImg"
             src="banner.png"
-            alt="Indian 2026 Video Collection Banner"
+            alt="Indian 2027 Video Collection Banner"
             onerror="this.style.display='none'; document.getElementById('bannerFallback').classList.add('show');"
           />
           <div id="bannerFallback" class="banner-fallback">
             <span class="banner-fallback-tag">INSTANT BUNDLE ACCESS</span>
-            <div class="banner-fallback-title">INDIAN 2026 VIR@L MM$ VIDEOS</div>
+            <div class="banner-fallback-title">INDIAN 2027 VIR@L MM$ VIDEOS</div>
           </div>
         </div>
 
@@ -906,7 +913,11 @@
           <svg class="crown-icon" width="22" height="18" viewBox="0 0 24 24" fill="#f5b935">
             <path d="M2 19h20v2H2v-2zm1.5-11L8 12l4-7 4 7 4.5-4-1.5 9H5L3.5 8z"/>
           </svg>
-          <div class="lang-pill">Hindi</div>
+          <div class="lang-pills">
+            <div class="lang-pill">Hindi</div>
+            <div class="lang-pill">Tamil</div>
+            <div class="lang-pill">Punjabi</div>
+          </div>
         </div>
 
         <h1 class="main-headline">
@@ -1080,7 +1091,7 @@
       </div>
 
       <div class="footer">
-        &copy; 2026 Indian 2026. All rights reserved.
+        &copy; 2027 Indian 2027. All rights reserved.
       </div>
     </div>
   </div>
@@ -1153,7 +1164,7 @@
       trackMetaEvent("InitiateCheckout", {
         value: SITE_CONFIG.numericAmount,
         currency: "INR",
-        content_name: "Indian 2026 Video Collection"
+        content_name: "Indian 2027 Video Collection"
       });
 
       window.location.href = SITE_CONFIG.checkoutUrl;
@@ -1276,7 +1287,7 @@
           {
             value: SITE_CONFIG.numericAmount,
             currency: "INR",
-            content_name: "Indian 2026 Video Collection"
+            content_name: "Indian 2027 Video Collection"
           },
           { eventID: orderRef }
         );
